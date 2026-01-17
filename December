@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The December Protocol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    body {
+        font-family: 'Work Sans', sans-serif;
+        background: #1a1a1a;
+        color: white;
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    /* Header Section */
+    .header {
+        background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%);
+        padding: 60px 40px;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 56px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+        margin-bottom: 16px;
+    }
+
+    .header .subtitle {
+        font-size: 24px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        opacity: 0.95;
+    }
+
+    /* Memorial Section */
+    .memorial {
+        background: #222;
+        padding: 50px 40px;
+        border-left: 6px solid #d32f2f;
+    }
+
+    .memorial p {
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: #e0e0e0;
+    }
+
+    .memorial strong {
+        color: #fff;
+        font-weight: 700;
+    }
+
+    .memorial .highlight {
+        color: #ff6b6b;
+        font-weight: 800;
+        text-transform: uppercase;
+        font-size: 20px;
+    }
+
+    /* Steps Section */
+    .steps-header {
+        background: #d32f2f;
+        padding: 24px 40px;
+        text-align: center;
+    }
+
+    .steps-header h2 {
+        font-size: 28px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+    }
+
+    .steps {
+        padding: 40px;
+        background: #f5f5f5;
+        color: #1a1a1a;
+    }
+
+    .step {
+        display: flex;
+        gap: 24px;
+        margin-bottom: 32px;
+        padding: 28px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        border-left: 6px solid #d32f2f;
+    }
+
+    .step:last-child {
+        margin-bottom: 0;
+    }
+
+    .step-num {
+        font-size: 48px;
+        font-weight: 800;
+        color: #d32f2f;
+        line-height: 1;
+        flex-shrink: 0;
+    }
+
+    .step-content h3 {
+        font-size: 22px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        color: #1a1a1a;
+    }
+
+    .step-content p {
+        font-size: 16px;
+        color: #444;
+        line-height: 1.7;
+    }
+
+    .step-content strong {
+        color: #1a1a1a;
+        font-weight: 700;
+    }
+
+    /* Warning Box */
+    .warning {
+        background: #1a1a1a;
+        color: white;
+        padding: 40px;
+        text-align: center;
+    }
+
+    .warning h3 {
+        font-size: 24px;
+        font-weight: 800;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #ff6b6b;
+    }
+
+    .warning p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: 0 auto;
+        color: #ccc;
+    }
+
+    .warning strong {
+        color: white;
+    }
+
+    /* Personal Responsibility Section */
+    .responsibility {
+        background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+        padding: 50px 40px;
+        color: white;
+        border-top: 4px solid #d32f2f;
+        border-bottom: 4px solid #d32f2f;
+    }
+
+    .responsibility h3 {
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 24px;
+        color: #ff6b6b;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+    }
+
+    .responsibility p {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        color: #e0e0e0;
+    }
+
+    .responsibility strong {
+        color: #fff;
+        font-weight: 700;
+    }
+
+    /* Community Responsibility Section */
+    .community {
+        background: #f5f5f5;
+        padding: 50px 40px;
+        color: #1a1a1a;
+        border-bottom: 4px solid #d32f2f;
+    }
+
+    .community h3 {
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 24px;
+        color: #d32f2f;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+    }
+
+    .community p {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .community strong {
+        color: #1a1a1a;
+        font-weight: 700;
+    }
+
+    /* Resources Section */
+    .resources {
+        background: #f5f5f5;
+        padding: 50px 40px;
+        color: #1a1a1a;
+    }
+
+    .resources h3 {
+        font-size: 28px;
+        font-weight: 800;
+        text-transform: uppercase;
+        color: #d32f2f;
+        margin-bottom: 32px;
+        text-align: center;
+    }
+
+    .resource-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .resource-item {
+        background: white;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+
+    .resource-item h4 {
+        font-size: 18px;
+        font-weight: 800;
+        color: #d32f2f;
+        margin-bottom: 12px;
+    }
+
+    .resource-item p {
+        font-size: 15px;
+        margin-bottom: 10px;
+        color: #555;
+    }
+
+    .resource-item strong {
+        color: #1a1a1a;
+        font-weight: 700;
+    }
+
+    /* Footer Quotes */
+    .footer-quotes {
+        background: #d32f2f;
+        padding: 60px 40px;
+        text-align: center;
+    }
+
+    .footer-quotes .quote {
+        font-size: 32px;
+        font-weight: 700;
+        font-style: italic;
+        margin-bottom: 20px;
+        line-height: 1.4;
+        color: white;
+    }
+
+    .footer-quotes .quote:last-of-type {
+        margin-bottom: 40px;
+    }
+
+    .footer-quotes .dedication {
+        font-size: 42px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        color: white;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+        .header {
+            padding: 40px 24px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+        }
+
+        .memorial, .steps, .resources {
+            padding: 32px 24px;
+        }
+
+        .responsibility {
+            padding: 32px 24px;
+        }
+
+        .community {
+            padding: 32px 24px;
+        }
+
+        .step {
+            flex-direction: column;
+            gap: 12px;
+            padding: 20px;
+        }
+
+        .resource-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-quotes {
+            padding: 40px 24px;
+        }
+
+        .footer-quotes .quote {
+            font-size: 24px;
+        }
+
+        .footer-quotes .dedication {
+            font-size: 28px;
+        }
+
+        .footer-quotes .site-url {
+            font-size: 18px;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>THE DECEMBER<br>PROTOCOL</h1>
+            <div class="subtitle">Save a Life</div>
+        </div>
+
+```
+    <!-- Memorial -->
+    <div class="memorial">
+        <p>My friend was a connector. He built a home for people in the noise. He was a patriarch of Denver's underground music scene—spanning punk roots to EDM evolution, throwing legendary after-hours parties, and bridging worlds that rarely touch.</p>
+        
+        <p>He died from accidental fentanyl poisoning. The part that breaks us: <span class="highlight">It was preventable.</span></p>
+        
+        <p>After his friends gave him Narcan, they thought the crisis was over. It wasn't. Narcan wears off. He was left alone. He overdosed again.</p>
+        
+        <p><strong>This protocol is how we honor him. By making sure it never happens again.</strong></p>
+    </div>
+
+    <!-- Steps Header -->
+    <div class="steps-header">
+        <h2>The 3 Non-Negotiable Steps</h2>
+    </div>
+
+    <!-- Steps -->
+    <div class="steps">
+        <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+                <h3>Administer Narcan Immediately.</h3>
+                <p><strong>Act fast—every second counts.</strong> Lay the person on their back and tilt their head up. Hold the nasal spray with your thumb on the bottom of the plunger. Insert the nozzle into one nostril until your fingers touch the bottom of their nose. Press the plunger firmly to release the full dose. If they don't respond after 2-3 minutes, give another dose in the other nostril. You cannot overdose someone on Narcan—when in doubt, give it.</p>
+                <p style="margin-top: 12px;"><strong>Learn more:</strong> <a href="https://www.narcan.com" target="_blank" style="color: #d32f2f;">narcan.com</a></p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+                <h3>Call 911. Always.</h3>
+                <p><strong>Even if you're scared.</strong> Colorado's Good Samaritan Law may offer protections when you call for help during an overdose. The person's life is worth more than your fear. Call. Give the address. Tell them it's an overdose. <strong>Stay on the line—the dispatcher will walk you through CPR and give you step-by-step instructions</strong> until help arrives.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+                <h3>Stay With Them. Get Them to a Hospital.</h3>
+                <p><strong>Narcan wears off in 30-90 minutes.</strong> Fentanyl can stay in the system much longer. If you leave them alone after giving Narcan, they can—and will—overdose again. Stay. Watch their breathing. Be ready to give more Narcan if needed. <strong>Do not leave until EMS arrives.</strong> A hospital can monitor them through the danger window that home cannot. If they refuse medical treatment or insist they're fine—stay anyway. Sit with them. Watch over them. Your presence could be the only thing standing between them and a second overdose. This is not the time to respect their wishes to be left alone. This is the time to save their life.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Warning -->
+    <div class="warning">
+        <h3>⚠️ Critical Understanding</h3>
+        <p><strong>Narcan is NOT a cure. It's a temporary reversal.</strong> Giving Narcan and walking away is like putting a band-aid on a gunshot wound. The underlying danger is still there. Follow all three steps. Every time. No exceptions.</p>
+    </div>
+
+    <!-- Personal Responsibility -->
+    <div class="responsibility">
+        <h3>Before the Party Starts: Know What You're Taking</h3>
+        <p>The protocol above is for emergencies—but the best emergency is the one that never happens.</p>
+        <p><strong>Test your substances.</strong> Fentanyl test strips are cheap, widely available, and take seconds to use. If you're going to partake, know what you're putting into your body. This is not paranoia. This is survival.</p>
+        <p><strong>Never ingest an unknown substance.</strong> Not a pill you found. Not a line someone handed you. Not something from a stranger or an unverified source. If it's not yours, don't take it—you have no idea what it could be. If you don't know exactly what it is and where it came from, it doesn't go in your body. Period.</p>
+        <p>This isn't judgment—it's reality. Fentanyl can come in many forms: pills, powders, and substances you wouldn't expect. Stay aware and on guard for the possibility, because there is no "safe" assumption anymore.</p>
+        <p><strong>You are the last line of defense for your own life.</strong> No one else can make this choice for you. Take responsibility for what enters your body, because the wrong decision doesn't come with a second chance.</p>
+    </div>
+
+    <!-- Community Responsibility -->
+    <div class="community">
+        <h3>Protect Your People: End the Secrecy</h3>
+        <p>If you use—own it. Not for judgment, but for safety.</p>
+        <p>When we hide our use, we put everyone around us at risk. Your friends can't carry Narcan if they don't know to carry it. Your partner can't watch for warning signs if they don't know there's danger. Your roommate can't avoid a stray substance if they don't know it exists. <strong>Secrecy doesn't protect you—it isolates you in the moment you need help most.</strong></p>
+        <p><strong>If you have fentanyl or any high-risk substance, secure it.</strong> Lock it away. Keep it far from anyone who doesn't understand what it is—children, guests, friends who didn't sign up for this risk. A curious mistake, a mislabeled bag, an accidental touch—these have killed people who never intended to use anything at all.</p>
+        <p>This scene, this culture, this community—it only survives if we take care of each other. That means being honest about what's in the room. It means making sure the people around you know what they're walking into. It means preparing yourself and your circle for the realities we live with.</p>
+        <p><strong>We don't get to make choices in a vacuum.</strong> Our decisions ripple outward. When you choose to partake, you also choose to be responsible—for yourself, for your space, and for every person who trusts you enough to be there with you.</p>
+        <p>Normalize the conversation. Destigmatize the honesty. Because the real danger isn't people knowing—it's people not knowing until it's too late.</p>
+    </div>
+
+    <!-- Resources -->
+    <div class="resources">
+        <h3>Essential Resources</h3>
+        <div class="resource-grid">
+            <div class="resource-item">
+                <h4>🆘 Get Free Narcan</h4>
+                <p><strong>NextDistro:</strong> Free Narcan by mail, no questions asked. nextdistro.org</p>
+                <p><strong>Local:</strong> Many pharmacies (CVS, Walgreens) provide Narcan without prescription.</p>
+            </div>
+
+            <div class="resource-item">
+                <h4>🧪 Test Your Substances</h4>
+                <p><strong>Fentanyl Test Strips:</strong> Available at harm reduction sites, some pharmacies, and online. Takes seconds. Could save your life.</p>
+                <p><strong>DanceSafe:</strong> Drug checking services and test kits. dancesafe.org</p>
+            </div>
+
+            <div class="resource-item">
+                <h4>📚 Learn How to Use</h4>
+                <p><strong>SAMHSA Toolkit:</strong> Free training resources. store.samhsa.gov</p>
+                <p><strong>Harm Reduction Coalition:</strong> In-person and online training. harmreduction.org</p>
+            </div>
+
+            <div class="resource-item">
+                <h4>☎️ Crisis Support</h4>
+                <p><strong>SAMHSA Helpline:</strong> 1-800-662-4357 (24/7, free, confidential)</p>
+                <p><strong>Never Use Alone:</strong> 1-800-484-3731</p>
+            </div>
+
+            <div class="resource-item">
+                <h4>⚖️ Colorado Good Samaritan Law</h4>
+                <p>Colorado law may offer legal protections when you call 911 during an overdose emergency. Search "Colorado Good Samaritan Law overdose" for current information.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Quotes -->
+    <div class="footer-quotes">
+        <p class="quote">"We don't leave our people alone."</p>
+        <p class="quote">"If we keep the party but lose the people, we've missed the point."</p>
+        <div class="dedication">In Loving Memory of Leonard</div>
+        <div class="site-url">decemberprotocol.org</div>
+    </div>
+</div>
+```
+
+</body>
+</html>
